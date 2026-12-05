@@ -1,19 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="./favicon.ico">
-    <meta name="keyword" content="一一导航、快捷办公网站，便捷查询，一键导航">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202311090101/show_ads_impl_fy2021.js?bust=31079653" id="google_shimpl"></script>
-    <script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2676485953692428" crossorigin="anonymous" data-checked-head="true"></script>
-    <title>一一导航</title>
-    <link href="//at.alicdn.com/t/c/font_3869217_mimvd4g07sp.css" rel="stylesheet" type="text/css"/>
-  <script type="module" crossorigin src="./assets/index-4ff91a9e.js"></script>
-  <link rel="stylesheet" href="./assets/index-07ed733e.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一一导航 · YiYi</title>
+<meta name="description" content="一一导航 — 简单、可靠、值得信赖的互联网基础服务。">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="./favicon.ico">
+<style>
+  :root{
+    --bg:#070d1c; --text:#e8eefc; --muted:#9fb0cf;
+    --blue:#1e5fd8; --cyan:#22d3ee; --line:rgba(255,255,255,.09);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text);
+    display:flex; flex-direction:column; min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .bg{position:fixed; inset:0; z-index:0; overflow:hidden}
+  .bg::before{
+    content:""; position:absolute; inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 30%,#000 30%,transparent 75%);
+    mask-image:radial-gradient(ellipse 90% 70% at 50% 30%,#000 30%,transparent 75%);
+  }
+  .glow{position:absolute; border-radius:50%; filter:blur(90px)}
+  .g1{width:560px;height:560px;left:-160px;top:-180px;background:radial-gradient(circle,#1e5fd8 0%,transparent 65%);opacity:.5}
+  .g2{width:480px;height:480px;right:-120px;bottom:-140px;background:radial-gradient(circle,#0e7490 0%,transparent 65%);opacity:.45}
+  .g3{width:340px;height:340px;left:50%;top:16%;transform:translateX(-50%);background:radial-gradient(circle,#22d3ee 0%,transparent 70%);opacity:.16}
+  main{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:72px 24px 56px;text-align:center}
+  .badge{display:inline-flex;align-items:center;gap:9px;padding:7px 18px;border:1px solid rgba(34,211,238,.35);border-radius:999px;font-size:13px;color:#7dd3fc;letter-spacing:.14em;background:rgba(34,211,238,.06);margin-bottom:40px}
+  .dot{width:7px;height:7px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  .logo{width:66px;height:66px;border-radius:18px;margin:0 auto 30px;background:linear-gradient(135deg,#1e5fd8,#22d3ee);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 44px rgba(30,95,216,.45)}
+  h1{font-size:46px;font-weight:700;letter-spacing:.08em;margin-bottom:16px;background:linear-gradient(120deg,#f5f8ff 30%,#7dd3fc 70%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-size:16px;color:var(--muted);letter-spacing:.34em;margin-bottom:60px;text-indent:.34em}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:940px;width:100%}
+  .card{min-width:0;text-align:left;padding:28px 26px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+  .card:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.4);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+  .icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;background:linear-gradient(135deg,rgba(30,95,216,.4),rgba(34,211,238,.22))}
+  .icon svg{width:20px;height:20px;stroke:#7dd3fc;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h2{font-size:16px;font-weight:600;letter-spacing:.1em;margin-bottom:10px;color:#dbe7ff}
+  .card p{font-size:13.5px;line-height:1.85;color:var(--muted)}
+  footer{position:relative;z-index:1;text-align:center;padding:26px 16px 36px;font-size:12.5px;color:#5b6c8f;letter-spacing:.1em}
+  @media (max-width:760px){
+    .cards{grid-template-columns:minmax(0,1fr);max-width:420px}
+    .card p{word-break:break-word}
+    h1{font-size:34px}
+    .tagline{letter-spacing:.2em;margin-bottom:44px}
+    main{padding:56px 20px 44px}
+  }
+</style>
 </head>
 <body>
-<div id="app"></div>
-
+<div class="bg">
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3"></div>
+</div>
+<main>
+  <span class="badge"><span class="dot"></span>域名备案审核中</span>
+  <div class="logo">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 20 12 16 4 20 Z"/></svg>
+  </div>
+  <h1>一一导航</h1>
+  <p class="tagline">简单 · 可靠 · 值得信赖</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></div>
+      <h2>基础服务</h2>
+      <p>提供稳定、安全的互联网基础服务，当前正在进行服务升级与维护。</p>
+    </div>
+    <div class="card">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h2>合规与安全</h2>
+      <p>严格遵守国家相关法律法规，切实保护用户隐私与数据安全。</p>
+    </div>
+    <div class="card">
+      <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+      <h2>联系我们</h2>
+      <p>商务合作与意见反馈请通过邮件联系我们：support@yiyidh.top</p>
+    </div>
+  </div>
+</main>
+<footer>© 2026 一一导航 · 保留所有权利</footer>
 </body>
 </html>
