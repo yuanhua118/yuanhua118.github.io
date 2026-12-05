@@ -34,9 +34,10 @@
   .g2{width:480px;height:480px;right:-120px;bottom:-140px;background:radial-gradient(circle,#0e7490 0%,transparent 65%);opacity:.45}
   .g3{width:340px;height:340px;left:50%;top:16%;transform:translateX(-50%);background:radial-gradient(circle,#22d3ee 0%,transparent 70%);opacity:.16}
   main{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:72px 24px 56px;text-align:center}
-  .badge{display:inline-flex;align-items:center;gap:9px;padding:7px 18px;border:1px solid rgba(34,211,238,.35);border-radius:999px;font-size:13px;color:#7dd3fc;letter-spacing:.14em;background:rgba(34,211,238,.06);margin-bottom:40px}
-  .dot{width:7px;height:7px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;animation:pulse 2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  .sec-label{font-size:12px;color:#5b6c8f;letter-spacing:.34em;text-indent:.34em;margin:0 0 18px}
+  .tools{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:680px;width:100%;margin-bottom:64px}
+  .tool{padding:13px 24px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:rgba(255,255,255,.04);color:#dbe7ff;font-size:14px;letter-spacing:.06em;text-decoration:none;transition:transform .3s ease,border-color .3s ease,background .3s ease,color .3s ease}
+  .tool:hover{border-color:rgba(34,211,238,.5);color:#7dd3fc;background:rgba(34,211,238,.08);transform:translateY(-2px)}
   .logo{width:66px;height:66px;border-radius:18px;margin:0 auto 30px;background:linear-gradient(135deg,#1e5fd8,#22d3ee);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 44px rgba(30,95,216,.45)}
   h1{font-size:46px;font-weight:700;letter-spacing:.08em;margin-bottom:16px;background:linear-gradient(120deg,#f5f8ff 30%,#7dd3fc 70%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
   .tagline{font-size:16px;color:var(--muted);letter-spacing:.34em;margin-bottom:60px;text-indent:.34em}
@@ -51,6 +52,7 @@
   @media (max-width:760px){
     .cards{grid-template-columns:minmax(0,1fr);max-width:420px}
     .card p{word-break:break-word}
+    .tool{padding:11px 18px;font-size:13px}
     h1{font-size:34px}
     .tagline{letter-spacing:.2em;margin-bottom:44px}
     main{padding:56px 20px 44px}
@@ -64,12 +66,22 @@
   <div class="glow g3"></div>
 </div>
 <main>
-  <span class="badge"><span class="dot"></span>域名备案审核中</span>
   <div class="logo">
     <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 20 12 16 4 20 Z"/></svg>
   </div>
   <h1>一一导航</h1>
   <p class="tagline">简单 · 可靠 · 值得信赖</p>
+  <p class="sec-label">在线工具</p>
+  <nav class="tools">
+    <a class="tool" href="/tools/hash-text">Hash 文本</a>
+    <a class="tool" href="/tools/json-prettify">JSON 美化</a>
+    <a class="tool" href="/tools/qrcode-generator">二维码生成</a>
+    <a class="tool" href="/tools/base64-string-converter">Base64 转换</a>
+    <a class="tool" href="/tools/date-converter">时间戳转换</a>
+    <a class="tool" href="/tools/uuid-generator">UUID 生成</a>
+    <a class="tool" href="/tools/token-generator">Token 生成</a>
+    <a class="tool" href="/tools/url-encoder">URL 编码</a>
+  </nav>
   <div class="cards">
     <div class="card">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></div>
