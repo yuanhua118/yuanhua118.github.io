@@ -1,4 +1,4 @@
-import{H as p,aD as c,aB as n,J as t,d as u,K as f,L as v,b,O as x,R as d,F as _,aX as C}from"./index-61effc08.js";const $=p("divider",`
+import{H as p,aD as c,aB as n,J as t,d as u,K as f,L as v,b,O as x,R as d,F as _,aX as C}from"./index-61effc08-zh.js";const $=p("divider",`
  position: relative;
  display: flex;
  width: 100%;

@@ -1,4 +1,4 @@
-import{G as r,H as n,J as t,aD as H,bd as V,be as j,d as D,K,L as c,$ as N,b,N as a,O as F,R as G,bg as I}from"./index-61effc08.js";const J=r([n("table",`
+import{G as r,H as n,J as t,aD as H,bd as V,be as j,d as D,K,L as c,$ as N,b,N as a,O as F,R as G,bg as I}from"./index-61effc08-zh.js";const J=r([n("table",`
  font-size: var(--n-font-size);
  font-variant-numeric: tabular-nums;
  line-height: var(--n-line-height);

@@ -1,4 +1,4 @@
-import{o,f as s,a3 as r,d as l,a4 as i,a5 as m,k as p,i as a,D as d}from"./index-61effc08.js";const g={class:"markdown-body"},h=r(`<h2>Configuration</h2><p>Set the global config</p><pre><code class="language-shell">git config --global user.name &quot;[name]&quot;
+import{o,f as s,a3 as r,d as l,a4 as i,a5 as m,k as p,i as a,D as d}from"./index-61effc08-zh.js";const g={class:"markdown-body"},h=r(`<h2>Configuration</h2><p>Set the global config</p><pre><code class="language-shell">git config --global user.name &quot;[name]&quot;
 git config --global user.email &quot;[email]&quot;
 </code></pre><h2>Get started</h2><p>Create a git repository</p><pre><code class="language-shell">git init
 </code></pre><p>Clone an existing git repository</p><pre><code class="language-shell">git clone [url]

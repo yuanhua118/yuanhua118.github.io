@@ -1,4 +1,4 @@
-import{d as E,n as T,b as D,v as I,o as e,f as a,k as s,i as n,x as N,w as d,F as R,h as L,g as S,l as O,y as B,z as m,m as y,t as F}from"./index-61effc08.js";import{a as U}from"./macAddress-f51f77e8.js";const H=`HISENSE VISUAL TECHNOLOGY CO.,LTD
+import{d as E,n as T,b as D,v as I,o as e,f as a,k as s,i as n,x as N,w as d,F as R,h as L,g as S,l as O,y as B,z as m,m as y,t as F}from"./index-61effc08-zh.js";import{a as U}from"./macAddress-f51f77e8.js";const H=`HISENSE VISUAL TECHNOLOGY CO.,LTD
 Qianwangang Road 218
 Qingdao Shandong 266510
 China`,p=`IEEE Registration Authority

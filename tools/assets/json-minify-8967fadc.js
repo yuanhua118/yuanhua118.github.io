@@ -1,4 +1,4 @@
-import{_ as a}from"./FormatTransformer.vue_vue_type_script_setup_true_lang-2a1a2140.js";import{l as r}from"./index-231c3e11.js";import{w as i}from"./defaults-4d6daddf.js";import{d as s,o as l,c as p}from"./index-61effc08.js";import"./TextareaCopyable-88f67987.js";import"./Copy-9b6b1e4b.js";import"./Scrollbar-4f42b0f4.js";const u=`{
+import{_ as a}from"./FormatTransformer.vue_vue_type_script_setup_true_lang-2a1a2140.js";import{l as r}from"./index-231c3e11.js";import{w as i}from"./defaults-4d6daddf.js";import{d as s,o as l,c as p}from"./index-61effc08-zh.js";import"./TextareaCopyable-88f67987.js";import"./Copy-9b6b1e4b.js";import"./Scrollbar-4f42b0f4.js";const u=`{
 	"hello": [
 		"world"
 	]

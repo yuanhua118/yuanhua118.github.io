@@ -1,4 +1,4 @@
-import{H as n,aB as o,d as C,K as S,L as v,aQ as R,$,b as T,O as w,R as a,aG as r}from"./index-61effc08.js";const E=n("statistic",[o("label",`
+import{H as n,aB as o,d as C,K as S,L as v,aQ as R,$,b as T,O as w,R as a,aG as r}from"./index-61effc08-zh.js";const E=n("statistic",[o("label",`
  font-weight: var(--n-label-font-weight);
  transition: .3s color var(--n-bezier);
  font-size: var(--n-label-font-size);
